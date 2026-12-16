@@ -14,6 +14,10 @@ Export your bookmarks from [Pinboard](https://pinboard.in)
 
 # Exporting
 
+If you get `HTTP 402 Payment Required`, check your [Pinboard subscription](https://pinboard.in/extend/).
+On an account whose subscription expired in February 2022, read-only exports worked until mid-November 2026.
+Pinboard then began rejecting both `tags/get` and `posts/all`, shortly after the annual fee rose from [\$22](https://web.archive.org/web/20261110001210/https://pinboard.in/) to [\$27](https://web.archive.org/web/20261111002904/https://pinboard.in/).
+
 Usage:
 
 **Recommended**: create `secrets.py` keeping your API parameters, e.g.:
